@@ -2,7 +2,7 @@ package lab10;
 
 public class test {
 
-	if (Calculator.add(3, 2) != 4) {
+	if (Calculator.add(3, 2) != 5) {
         throw new RuntimeException("Test Failed");
     }
 
